@@ -1,0 +1,192 @@
+/* ========================= */
+/* NAVBAR BASE */
+/* ========================= */
+
+.navbar {
+ 
+  height: 70px;
+  padding: 0 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+
+  background: transparent;
+  z-index: 1000;
+}
+
+.navbar.scrolled {
+  background: rgba(15, 30, 45, 0.65);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 6px 30px rgba(0, 0, 0, 0.35);
+}
+
+
+
+
+
+
+
+
+
+
+
+/* ========================= */
+/* LOGO */
+/* ========================= */
+
+.logo {
+  height: 42px;
+}
+
+/* ========================= */
+/* HAMBURGER */
+/* ========================= */
+
+.hamburger {
+  font-size: 26px;
+  cursor: pointer;
+  color: var(--cyan-glow);
+  z-index: 1001;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.hamburger:hover,
+.hamburger.active {
+  transform: scale(1.15);
+  color: #ffffff;
+}
+
+/* ========================= */
+/* MOBILE NAV MENU */
+/* ========================= */
+
+.nav-links {
+  position: absolute;
+  top: 80px;
+  right: -320px;
+  width: 300px;
+  padding: 26px 0;
+
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+
+  border-radius: 14px 0 0 14px;
+
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+
+  transition: right 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 999;
+}
+
+.nav-links.open {
+  right: 20px;
+}
+
+/* ========================= */
+/* NAV LINKS */
+/* ========================= */
+
+.nav-links a {
+  padding: 16px;
+  text-decoration: none;
+  color: var(--frost-gray);
+  font-size: 18px;
+  letter-spacing: 1px;
+  transition: transform 0.25s ease, color 0.25s ease;
+}
+
+/* DESKTOP HOVER */
+.nav-links a:hover {
+  transform: scale(1.15);
+  color: var(--cyan-glow);
+}
+
+/* MOBILE TAP + ACCESSIBILITY */
+.nav-links a:active,
+.nav-links a:focus,
+.nav-links a:focus-visible {
+  transform: scale(1.15);
+  color: var(--cyan-glow);
+  outline: none;
+}
+
+/* ========================= */
+/* MOBILE OPTIMIZATION */
+/* ========================= */
+
+@media (max-width: 768px) {
+  .nav-links a {
+    font-size: 17px;
+  }
+
+  .nav-links a:active {
+    transform: scale(1.2);
+  }
+}
+
+/* ========================= */
+/* LANGUAGE SWITCH (HOVER ZOOM) */
+/* ========================= */
+
+.lang-switch-menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+
+  padding: 14px 0;
+  margin-top: 18px;
+
+  font-size: 15px;
+  letter-spacing: 1px;
+  color: var(--frost-gray);
+
+  cursor: pointer;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+
+  transition: transform 0.25s ease;
+}
+
+.lang-switch-menu span {
+  transition: transform 0.25s ease, color 0.25s ease;
+}
+
+/* ZOOM EFFECT */
+.lang-switch-menu:hover {
+  transform: scale(1.15);
+}
+
+/* ACTIVE LANGUAGE */
+.lang-switch-menu .active {
+  color: var(--cyan-glow);
+  font-weight: 500;
+}
+
+/* HOVER COLOR BOOST */
+.lang-switch-menu:hover span {
+  color: var(--cyan-glow);
+}
+
+.lang-switch-menu .divider {
+  opacity: 0.6;
+}
+
+/* ========================= */
+/* NAVBAR SCROLL EFFECT */
+/* ========================= */
+
+.navbar.scrolled {
+  background: rgba(15, 30, 43, 0.55); /* glass dark */
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}

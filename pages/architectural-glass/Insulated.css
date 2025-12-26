@@ -1,0 +1,72 @@
+/* Insulated.css */
+
+/* Apply font to the entire page */
+.insulated-page {
+  font-family: 'Inter', 'Helvetica Neue', Montserrat, Roboto, Avenir, sans-serif;
+  color: #ffffff; /* optional default color */
+}
+
+/* Target all text inside, including MUI Typography */
+
+.insulated-page {
+  font-family:
+    "Helvetica Neue",
+    "Montserrat",
+    "Futura",
+    "Roboto",
+    "Avenir",
+    sans-serif;
+}
+
+
+
+/* Optional: Fine-tune headers */
+.insulated-page h1,
+.insulated-page h2,
+.insulated-page h3,
+.insulated-page h4,
+.insulated-page h5,
+.insulated-page h6 {
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* Optional: Body text */
+.insulated-page p,
+.insulated-page span,
+.insulated-page li {
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+/* Optional: Accent line for cards */
+.insulated-page .accent-line {
+  background: #7FFFD4;
+  width: 70px;
+  height: 4px;
+  border-radius: 2px;
+  margin-top: 8px;
+}
+
+.insulated-page .MuiTypography-root {
+  font-family:
+    "Helvetica Neue",
+    "Montserrat",
+    "Futura",
+    "Roboto",
+    "Avenir",
+    sans-serif;
+}
+
+.insulated-page .MuiTypography-h2,
+.insulated-page .MuiTypography-h4,
+.insulated-page .MuiTypography-h5 {
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.insulated-page .MuiTypography-body1 {
+  font-weight: 300;
+  letter-spacing: 0.2px;
+}

@@ -1,0 +1,501 @@
+
+/* ================= FONT RESET ================= */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* ================= FONT ENFORCEMENT ================= */
+.automotive-glass-page {
+  font-family:
+    "Montserrat",
+    "Helvetica Neue",
+    "Futura",
+    "Roboto",
+    "Avenir",
+    system-ui,
+    sans-serif;
+
+  background-color: #1C2833;
+  color: #ffffff;
+}
+
+.automotive-glass-page h1,
+.automotive-glass-page h2,
+.automotive-glass-page h3 {
+  font-family: "Montserrat", "Helvetica Neue", sans-serif;
+  letter-spacing: 0.04em;
+}
+
+.automotive-glass-page p,
+.automotive-glass-page li,
+.automotive-glass-page td,
+.automotive-glass-page span {
+  font-family: "Roboto", "Avenir", sans-serif;
+}
+
+.automotive-glass-page button,
+.automotive-glass-page .tab,
+.automotive-glass-page .tab-button {
+  font-family: inherit;
+}
+
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* ================= GLOBAL ================= */
+.automotive-glass-page {
+  font-family:
+    "Inter",
+    "Montserrat",
+    "Roboto",
+    "Helvetica Neue",
+    Arial,
+    system-ui,
+    sans-serif;
+
+     background-color: #1C2833;
+     color:#ffffff;
+}
+
+
+/* ================= HERO ================= */
+.hero {
+  position: relative;
+  
+  display: flex;
+  flex-direction: column;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.25);
+  z-index: 1;
+}
+
+/* ================= NAVBAR ================= */
+
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* ================= HERO CONTENT ================= */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 60px;
+  gap: 60px;
+}
+
+.hero-text {
+  max-width: 520px;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin-bottom: 24px;
+}
+
+.highlight {
+  background: linear-gradient(135deg, #4fc3f7, #00bcd4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-text p {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.65;
+  opacity: 0.9;
+  margin-bottom: 32px;
+}
+
+/* ================= BUTTONS ================= */
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+}
+
+.btn {
+  font-family: inherit;
+  border: none;
+  padding: 12px 26px;
+  border-radius: 28px;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn.primary {
+  background: linear-gradient(135deg, #ff6b35, #f7931e);
+  color: #ffffff;
+}
+
+.btn.secondary {
+  background: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+/* ================= HERO VISUAL ================= */
+.hero-visual {
+  max-width: 520px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.hero-image {
+  position: relative;
+  border-radius: 22px;
+  overflow: hidden;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+}
+
+.image-badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: linear-gradient(135deg, #4caf50, #66bb6a);
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* ================= HERO CARD ================= */
+.hero-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(20px);
+  padding: 30px;
+  border-radius: 22px;
+}
+
+.hero-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  margin-bottom: 20px;
+}
+
+.specs {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.spec {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  padding-bottom: 8px;
+}
+
+.card-btn {
+  margin-top: 22px;
+  width: 100%;
+}
+
+/* ================= TABS SECTION ================= */
+.tabs-section {
+  position: relative;
+  padding: 90px 60px;
+}
+
+.tabs-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.25);
+}
+
+.tabs-section > * {
+  position: relative;
+  z-index: 2;
+}
+
+/* ================= TITLES ================= */
+.section-title-container {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-title {
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  padding: 20px 40px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(10px);
+}
+
+.section-subtitle {
+  margin-top: 15px;
+  font-size: 16px;
+  font-weight: 400;
+  opacity: 0.85;
+}
+
+/* ================= TABS ================= */
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.tab {
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  background: transparent;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 18px;
+  color: rgba(255, 255, 255, 0.8);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.tab.active,
+.tab:hover {
+  background: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+}
+
+/* ================= TAB CONTENT ================= */
+.tab-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.tab-images {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.tab-image img {
+  width: 300px;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+/* ================= TAB INFO ================= */
+.tab-info {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(12px);
+  padding: 30px;
+  border-radius: 18px;
+}
+
+.tab-info h2 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.tab-info p {
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 22px;
+}
+
+/* ================= BUTTON ================= */
+.tab-button {
+  display: inline-block;
+  background: linear-gradient(135deg, #4fc3f7, #00bcd4);
+  padding: 12px 26px;
+  border-radius: 28px;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+/* ================= TABLE ================= */
+.tab-table h3 {
+  font-size: 18px;
+  margin-bottom: 14px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+td {
+  padding: 12px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* ================= ANIMATION ================= */
+.tabs-content {
+  animation: fade 0.35s ease;
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ================= RESPONSIVE ================= */
+/* ================= TABLET ================= */
+@media (max-width: 1024px) {
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+  /* ---------- HERO ---------- */
+  .hero {
+    min-height: auto;
+    padding-top: 80px;
+  }
+
+  .hero-content {
+    padding: 32px 16px;
+    gap: 24px;
+  }
+
+  .hero-text {
+    max-width: 100%;
+  }
+
+  .hero-text h1 {
+    font-size: 30px;
+    line-height: 1.15;
+    margin-bottom: 16px;
+  }
+
+  .hero-text p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+
+  .hero-visual {
+    max-width: 100%;
+    gap: 16px;
+  }
+
+  .hero-image img {
+    width: 100%;
+    max-height: 200px;
+    object-fit: cover;
+    border-radius: 18px;
+  }
+
+  .hero-card {
+    padding: 20px;
+    margin-top: -10px; /* visually connects image + card */
+  }
+
+  /* ---------- TABS SECTION ---------- */
+  .tabs-section {
+    padding: 50px 16px;
+  }
+
+  .section-title {
+    font-size: 26px;
+    padding: 14px 18px;
+  }
+
+  .section-subtitle {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  /* ---------- TABS ---------- */
+  .tabs {
+    justify-content: flex-start;
+    gap: 12px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .tab {
+    white-space: nowrap;
+    padding: 12px 22px;
+    font-size: 13px;
+  }
+
+  /* ---------- TAB CONTENT ---------- */
+  .tab-images {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .tab-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+  }
+
+  .tab-info {
+    padding: 22px;
+  }
+
+  .tab-info h2 {
+    font-size: 22px;
+  }
+
+  .tab-info p {
+    font-size: 14px;
+  }
+
+  table td {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+}

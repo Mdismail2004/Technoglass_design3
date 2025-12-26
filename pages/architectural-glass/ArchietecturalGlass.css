@@ -1,0 +1,219 @@
+/* ================= GLOBAL ================= */
+body {
+  background: #a7d8f0;
+  font-family: "Montserrat", "Helvetica Neue", "Avenir", "Futura", "Roboto", sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* ================= HERO ================= */
+.arch-material-hero {
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.arch-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(28, 40, 51, 0.65),
+    rgba(28, 40, 51, 0.8)
+  );
+  z-index: 1;
+}
+
+.arch-hero-center {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2;
+}
+
+/* ================= GLASS HERO CARD ================= */
+.arch-hero-content {
+  max-width: 900px;
+  padding: 60px 80px;
+  text-align: center;
+
+  background: rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+
+  border-radius: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 35px 80px rgba(0, 0, 0, 0.45);
+
+  position: relative;
+}
+
+/* ================= HERO TEXT ================= */
+.arch-hero-content h1 {
+  font-family: "Montserrat", "Helvetica Neue", sans-serif;
+  font-size: 56px;
+  font-weight: 300;
+  color: #ffffff;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+}
+
+.arch-hero-content h2 {
+  font-family: "Montserrat", "Helvetica Neue", sans-serif;
+  font-size: 26px;
+  color: #7fffd4;
+  margin-bottom: 24px;
+  font-weight: 400;
+}
+
+.arch-hero-content p {
+  font-family: "Roboto", "Avenir", sans-serif;
+  font-size: 17px;
+  font-weight: 300;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.8;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+/* ================= MATERIAL SECTION ================= */
+.arch-material-section {
+  padding: 80px 8% 100px;
+  background: linear-gradient(180deg, #1c2833, #0f172a);
+}
+
+.arch-card-title {
+  font-family: "Montserrat", "Helvetica Neue", sans-serif;
+  text-align: center;
+  font-size: 38px;
+  color: #ffffff;
+  margin-bottom: 60px;
+  font-weight: 400;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+/* ================= CARDS ================= */
+.arch-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+}
+
+/* Glass Card */
+.arch-material-card {
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: 24px;
+  cursor: pointer;
+  overflow: hidden;
+  border: 1px solid rgba(0, 191, 255, 0.35);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4);
+  transition: all 0.45s ease;
+  position: relative;
+}
+
+.arch-material-card:hover {
+  box-shadow:
+    0 35px 70px rgba(0, 191, 255, 0.45),
+    inset 0 0 0 1px rgba(127, 255, 212, 0.4);
+}
+
+.arch-material-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.arch-material-card:hover img {
+  transform: scale(1.12);
+}
+
+.arch-material-card h4 {
+  font-family: "Montserrat", "Helvetica Neue", sans-serif;
+  padding: 22px;
+  font-size: 18px;
+  font-weight: 600;
+  text-align: center;
+  color: #ffffff;
+  font-weight: 500;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+/* ================= SPECIFICATION ================= */
+.arch-spec-section {
+  background: linear-gradient(180deg, #1c2833, #0b1220);
+  padding: 110px 12%;
+}
+
+.arch-spec-title {
+  font-family: "Montserrat", "Helvetica Neue", sans-serif;
+  font-size: 38px;
+  font-weight: 400;
+  color: #ffffff;
+  margin-bottom: 25px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.arch-spec-section p,
+.arch-spec-section li {
+  font-family: "Roboto", "Avenir", sans-serif;
+  color: #d9d9d9;
+  font-size: 17px;
+  line-height: 1.8;
+  font-weight: 300;
+  text-transform: lowercase;
+}
+
+.arch-spec-section ul {
+  padding-left: 22px;
+}
+
+/* ================= NOISE TEXTURE ================= */
+.arch-material-card::after,
+.arch-hero-content::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("https://grainy-gradients.vercel.app/noise.svg");
+  opacity: 0.08;
+  pointer-events: none;
+  border-radius: inherit;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .arch-hero-content {
+    padding: 40px 28px;
+  }
+
+  .arch-hero-content h1 {
+    font-size: 36px;
+  }
+
+  .arch-hero-content h2 {
+    font-size: 20px;
+  }
+
+  .arch-card-title,
+  .arch-spec-title {
+    font-family: "Montserrat", "Helvetica Neue", sans-serif;
+    font-size: 28px;
+  }
+
+  .arch-material-section {
+    padding: 60px 6% 80px;
+  }
+
+  .arch-spec-section {
+    padding: 80px 8%;
+  }
+}

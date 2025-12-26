@@ -1,0 +1,35 @@
+.strengths-page {
+  padding: 80px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.strengths-page h1 {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 50px;
+  color: #0b2c5f;
+}
+
+.strengths-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.strength-card {
+  padding: 30px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #1c3c72, #0b2c5f);
+  color: #fff;
+}
+
+.strength-card h3 {
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+.strength-card p {
+  font-size: 16px;
+  line-height: 1.6;
+}

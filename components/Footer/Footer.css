@@ -1,0 +1,94 @@
+.footer {
+  background: #1c2833;
+  color: #d9d9d9;
+  padding: 60px 30px 20px;
+  font-family: "Montserrat", sans-serif;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+}
+
+.footer-brand h3 {
+  color: #ffffff;
+  letter-spacing: 1px;
+}
+
+.footer-brand p {
+  margin-top: 12px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #a7d8f0;
+}
+
+.footer-links h4,
+.footer-contact h4 {
+  color: #ffffff;
+  margin-bottom: 14px;
+}
+
+.footer-links a {
+  display: block;
+  text-decoration: none;
+  color: #d9d9d9;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  color: #00bfff;
+}
+
+.footer-contact p {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.footer-vision img {
+  max-width: 140px;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #4682b4;
+  font-size: 13px;
+  color: #d9d9d9;
+}
+
+/* ================= INTERNATIONAL CUSTOMERS ================= */
+
+.footer-customers h4 {
+  color: #ffffff;
+  margin-bottom: 14px;
+}
+
+.footer-customers ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-customers li {
+  position: relative;
+  padding-left: 18px;
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #a7d8f0;
+}
+
+/* Diamond bullet */
+.footer-customers li::before {
+  content: "◆";
+  position: absolute;
+  left: 0;
+  top: 2px;
+  font-size: 10px;
+  color: #00bfff;
+}
